@@ -1,1 +1,2 @@
 hello GIT
+I wrote new line
